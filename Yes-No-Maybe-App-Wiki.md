@@ -1,5 +1,5 @@
 Welcome to the `[Yes][No][Maybe].app` Wiki.
 
 # How To:
-- [Artist – english](how)
-- [Artist – deutsch](how)
+- [Artist – english](/How-To---Artist---EN)
+- [Artist – deutsch](/How-To---Artist---DE)
