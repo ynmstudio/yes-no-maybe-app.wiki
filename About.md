@@ -23,5 +23,5 @@ Die YesNoMaybe-App wurde vornehmlich für vielschichtige, medienübergreifende K
 
 
 # How To:
-- [Artist – english](How-To---Artist---EN)
-- [Artist – deutsch](How-To---Artist---DE)
+- [Artist - english](https://github.com/ynmstudio/yes-no-maybe-app/raw/main/docs/downloads/YesNoMaybeApp-HowTo-EN.pdf)
+- [Artist - deutsch](https://github.com/ynmstudio/yes-no-maybe-app/raw/main/docs/downloads/YesNoMaybeApp-HowTo-DE.pdf)
