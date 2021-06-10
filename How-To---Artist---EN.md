@@ -38,3 +38,5 @@ Changes to applications are automatically saved. It’s possible to see a jury�
 It is not possible to make changes after the application has been submitted. 
 
 If you’d like to save and come back to your application, click “Save and close.” If your application is ready to go, click “Completed! Send.”
+
+[download as PDF](https://github.com/ynmstudio/yes-no-maybe-app/raw/main/docs/downloads/YesNoMaybeApp-HowTo-EN.pdf)
