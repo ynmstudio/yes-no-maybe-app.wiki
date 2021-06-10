@@ -38,3 +38,5 @@ Du kannst Deine angelegte Bewerbung jederzeit vor dem Abgabetermin ändern, inde
 Viel Spaß bei der Bewerbung!
 
   PS: Unsere FAQs und Bewerbungsbedingungen listen noch mehr Details und können vielleicht noch offene Fragen beantowrten, ein Blick darauf lohnt sich.
+
+[PDF herunterladen](https://github.com/ynmstudio/yes-no-maybe-app/raw/main/docs/downloads/YesNoMaybeApp-HowTo-DE.pdf)
