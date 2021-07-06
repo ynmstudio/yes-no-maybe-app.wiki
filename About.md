@@ -10,7 +10,7 @@ The tool is available to an unlimited number of applicants. With the help of eas
 
 ### deutsch
 
-Gemeinsam mit [Yil & Mann](https://ynm.studio) – Studio für Kommunikationsdesign und Web Development – entwickelte der [Berlin Art Prize e.V.](https://www.berlinartprize.com ein online-basiertes Werkzeug für einen anonymisierten Bewerbungs- und Auswahlprozess in der zeitgenössischen Kunst. 
+Gemeinsam mit [Yil & Mann](https://ynm.studio) – Studio für Kommunikationsdesign und Web Development – entwickelte der [Berlin Art Prize e.V.](https://www.berlinartprize.com) ein online-basiertes Werkzeug für einen anonymisierten Bewerbungs- und Auswahlprozess in der zeitgenössischen Kunst. 
 
 
 Mit der YesNoMaybe-App lassen sich unkompliziert Bewerbungsunterlagen einreichen, speichern und anonymisieren. Sind sie einmal gesammelt, so kann die YesNoMaybe-App im späteren Verlauf  den kompletten Bewertungsprozess steuern. Dazu kann eine Jury zusammengestellt werden, die mithilfe des Tools die Einreichungen bewertet. Die Anwendung ist einfach, nur wenige Schritte sind nötig, um zwischen den Portfolios zu wechseln, die gesamte Darstellung soll die Konzentration der Anwendenden auf die Inhalte der Einreichungen lenken. Ein interner Chat und Kommentarfunktionen bieten den Juror:innnen differenzierte Möglichkeiten, die Bewerbungsunterlagen zu diskutieren und zu bewerten. Mit der YesNoMaybe-App kann eine Jury transparent und auch im Nachhinein nachvollziehbar Entscheidungen treffen.
